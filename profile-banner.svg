@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-labelledby="title">
+  <title id="title">ChrisPengu — Web development and creative coding</title>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#141529"/>
+      <stop offset="1" stop-color="#282448"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#EEA8C9"/>
+      <stop offset="0.53" stop-color="#B4A5F2"/>
+      <stop offset="1" stop-color="#9BDCF6"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="880" height="210" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="880" height="210" fill="url(#night)"/>
+    <circle cx="745" cy="104" r="90" fill="none" stroke="#B4A5F2" stroke-opacity="0.20"/>
+    <circle cx="745" cy="104" r="65" fill="none" stroke="#9BDCF6" stroke-opacity="0.14"/>
+    <path d="M478 204C560 192 595 149 644 131S717 155 774 132 835 56 902 38L902 210H478Z" fill="url(#wave)" opacity="0.13"/>
+    <path d="M478 204C560 192 595 149 644 131S717 155 774 132 835 56 902 38" fill="none" stroke="url(#wave)" stroke-width="2"/>
+    <path d="M514 214C592 190 619 163 662 158S726 176 784 146 850 91 908 79" fill="none" stroke="url(#wave)" stroke-opacity="0.38"/>
+    <path d="M745 77v26m-13-13h26M806 31v14m-7-7h14M651 64v10m-5-5h10" stroke="#D9CFFC" stroke-linecap="round"/>
+    <rect x="48" y="48" width="42" height="3" rx="1.5" fill="#EEA8C9"/>
+    <text x="46" y="116" fill="#FAF7FF" font-family="system-ui, sans-serif" font-size="55" font-weight="700">ChrisPengu</text>
+    <text x="49" y="153" fill="#DDD5F5" font-family="system-ui, sans-serif" font-size="24">Web development · Creative coding</text>
+  </g>
+</svg>
