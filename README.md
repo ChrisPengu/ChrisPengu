@@ -4,9 +4,9 @@
 
 <img align="left" src="./0-1.png" width="152" height="152" alt="A winking chibi character holding a drink" />
 
-- 🌐 I'm ChrisPengu. I enjoy building software, and frontend is my favorite part. I'm especially interested in UI/UX and how small design choices can make an interface easier to use.
-- 🧩 I've also worked on backend features and used relational databases for basics like storing and querying application data.
-- 🎨 I like experimenting with animation and interactive visuals when they fit the project.
+- 🌐 I'm ChrisPengu. I enjoy building software, and frontend is my favorite part. I'm especially interested in UI/UX and how small design choices can make an interface easier to use
+- 🧩 I've also worked on backend features and used relational databases for basics like storing and querying application data
+- 🎨 I like experimenting with animation and interactive visuals when they fit the project
 
 <br clear="left" />
 
@@ -18,9 +18,9 @@
   </a>
 </p>
 
-- **Frontend** - I use HTML, CSS, and JavaScript or TypeScript to build responsive interfaces. I've worked with React and SvelteKit.
-- **Backend** - I've used Node.js with Express and Java with Spring Boot to build server-side features.
-- **Databases and version control** - I've used MySQL and SQLite for basic data storage and queries, and Git to track changes.
+- **Frontend** - I use HTML, CSS, and JavaScript or TypeScript to build responsive interfaces. I've worked with React and SvelteKit
+- **Backend** - I've used Node.js with Express and Java with Spring Boot to build server-side features
+- **Databases and version control** - I've used MySQL and SQLite for basic data storage and queries, and Git to track changes
 
 ## 📊 GitHub Stats
 
