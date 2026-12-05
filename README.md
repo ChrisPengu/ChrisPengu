@@ -1,12 +1,33 @@
-![ChrisPengu — Web development and creative coding](./profile-banner.svg)
+# Hi There 👋
 
-**Open to software engineering internships** · Web development and backend systems
+## ✨ About Me
 
-I build web apps for projects such as library management and music playback, and I enjoy experimenting with game logic and interactive visuals. I work with TypeScript, JavaScript, and Java across individual and team projects.
+<img align="left" src="./0-1.png" width="152" height="152" alt="A winking chibi character holding a drink" />
 
-## Selected projects
+- 🌐 I'm ChrisPengu. I enjoy building for the web, especially where frontend development and UI/UX meet.
+- 🎨 I pay attention to visual hierarchy, typography, and the small interaction details that make an interface easier to use.
+- 📱 I like turning ideas into responsive layouts and refining how they feel on both a phone and a desktop.
+- 🎮 I also enjoy creative coding, especially playful motion and interactive visuals.
 
-- **EAUT Library** · A team coursework project that simulates book loans, renewals, and returns. It includes unit, integration, and system tests. Built with SvelteKit, TypeScript, and SQLite. [View repository](https://github.com/ChrisPengu/Xay-dung-ung-dung-Web-quan-ly-thu-vien-cho-truong-EAUT)
-- **DocuCatalog** · A library resource catalog that tracks acquisition requests from proposal and approval through cataloging and inventory. Built with Spring Boot, Thymeleaf, and MySQL. [View repository](https://github.com/ChrisPengu/Xay-dung-ung-dung-web-quan-ly-phat-trien-va-bien-muc-nguon-tai-lieu)
-- **Odette** · A team music web app with playback queues, synchronized lyrics, and collaborative playlists. Built with React, Express, and MySQL. [View repository](https://github.com/ChrisPengu/Web-App-Nghe-Nhac-Truc-Tuyen-Odette)
-- **Kỳ Thập** · A browser-based Xiangqi project. I focused on the JavaScript AI, including legal move generation, position evaluation, and backtracking search. [View repository](https://github.com/ChrisPengu/Chuong-trinh-mo-phong-co-tuong-bang-Backtracking)
+<br clear="left" />
+
+## 🛠️ Languages & Tools
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,svelte,nodejs,express,mysql,git&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Svelte, Node.js, Express, MySQL, and Git" />
+  </a>
+</p>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img width="53%" src="https://github-stats-extended.vercel.app/api?username=ChrisPengu&amp;show_icons=true&amp;theme=dracula" alt="ChrisPengu's GitHub stats" />
+  <img width="43%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ChrisPengu&amp;layout=compact&amp;theme=dracula" alt="Most used languages across ChrisPengu's public repositories" />
+</p>
+
+## 📈 Commit Activity
+
+<p align="center">
+  <img width="68%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ChrisPengu&amp;theme=dracula&amp;utcOffset=7" alt="ChrisPengu's commits by time of day in UTC+7" />
+</p>
