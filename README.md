@@ -18,9 +18,9 @@
   </a>
 </p>
 
-- **Frontend** — I use HTML, CSS, and JavaScript or TypeScript to build responsive interfaces. I've worked with React and SvelteKit.
-- **Backend** — I've used Node.js with Express and Java with Spring Boot to build server-side features.
-- **Databases and version control** — I've used MySQL and SQLite for basic data storage and queries, and Git to track changes.
+- **Frontend** - I use HTML, CSS, and JavaScript or TypeScript to build responsive interfaces. I've worked with React and SvelteKit.
+- **Backend** - I've used Node.js with Express and Java with Spring Boot to build server-side features.
+- **Databases and version control** - I've used MySQL and SQLite for basic data storage and queries, and Git to track changes.
 
 ## 📊 GitHub Stats
 
