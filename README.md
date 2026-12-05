@@ -4,10 +4,9 @@
 
 <img align="left" src="./0-1.png" width="152" height="152" alt="A winking chibi character holding a drink" />
 
-- 🌐 I'm ChrisPengu. I enjoy building for the web, especially where frontend development and UI/UX meet.
-- 🎨 I pay attention to visual hierarchy, typography, and the small interaction details that make an interface easier to use.
-- 📱 I like turning ideas into responsive layouts and refining how they feel on both a phone and a desktop.
-- 🎮 I also enjoy creative coding, especially playful motion and interactive visuals.
+- 🌐 I'm ChrisPengu. I enjoy building software, and frontend is my favorite part. I'm especially interested in UI/UX and how small design choices can make an interface easier to use.
+- 🧩 I've also worked on backend features and used relational databases for basics like storing and querying application data.
+- 🎨 I like experimenting with animation and interactive visuals when they fit the project.
 
 <br clear="left" />
 
@@ -15,9 +14,13 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,svelte,nodejs,express,mysql,git&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Svelte, Node.js, Express, MySQL, and Git" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,svelte,nodejs,express,java,spring,mysql,git&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Svelte, Node.js, Express, Java, Spring, MySQL, and Git" />
   </a>
 </p>
+
+- **Frontend** — I use HTML, CSS, and JavaScript or TypeScript to build responsive interfaces. I've worked with React and SvelteKit.
+- **Backend** — I've used Node.js with Express and Java with Spring Boot to build server-side features.
+- **Databases and version control** — I've used MySQL and SQLite for basic data storage and queries, and Git to track changes.
 
 ## 📊 GitHub Stats
 
