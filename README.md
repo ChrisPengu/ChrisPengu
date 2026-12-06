@@ -4,7 +4,7 @@
 
 <img align="left" src="./0-1.png" width="152" height="152" alt="A winking chibi character holding a drink" />
 
-- 🌐 I'm ChrisPengu. I enjoy building software, and frontend is my favorite part. I'm especially interested in UI/UX and how small design choices can make an interface easier to use
+- 🌐 I'm ChrisPengu. I like building web interfaces and figuring out how to make them easier to use
 - 🧩 I've also worked on backend features and used relational databases for basics like storing and querying application data
 - 🎨 I like experimenting with animation and interactive visuals when they fit the project
 
@@ -18,9 +18,9 @@
   </a>
 </p>
 
-- **Frontend** - I use HTML, CSS, and JavaScript or TypeScript to build responsive interfaces. I've worked with React and SvelteKit
-- **Backend** - I've used Node.js with Express and Java with Spring Boot to build server-side features
-- **Databases and version control** - I've used MySQL and SQLite for basic data storage and queries, and Git to track changes
+- **Frontend** uses HTML, CSS, JavaScript, and TypeScript, with React and SvelteKit
+- **Backend** work includes Express and Spring Boot
+- **Databases and version control** include MySQL, SQLite, and Git
 
 ## 📊 GitHub Stats
 
@@ -34,3 +34,4 @@
 <p align="center">
   <img width="68%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ChrisPengu&amp;theme=dracula&amp;utcOffset=7" alt="ChrisPengu's commits by time of day in UTC+7" />
 </p>
+
